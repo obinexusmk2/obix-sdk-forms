@@ -1,0 +1,30 @@
+{
+  "name": "@obinexusltd/obix-sdk-forms",
+  "version": "0.1.0",
+  "description": "OBIX Forms - Validation, autocomplete, progressive enhancement",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "license": "MIT",
+  "author": "OBINexus <okpalan@protonmail.com>",
+  "peerDependencies": {
+    "@obinexusltd/obix-sdk-core": "^0.1.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
